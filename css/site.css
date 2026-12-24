@@ -235,8 +235,18 @@ p { margin: 0; }
 .hero-full .btn { min-height: 64px; padding: 16px 36px; font-size: 18px; border-radius: 12px; }
 .btn-ghost { background: transparent; color: var(--white); border: 2px solid rgba(255,255,255,.55); }
 .btn-ghost:hover { background: rgba(255,255,255,.1); color: var(--white); }
-.hero-circle { justify-self: center; width: min(100%, 600px); aspect-ratio: 1; border-radius: 50%; padding: 22px; border: 2px dashed rgba(201,164,76,.6); }
-.hero-circle-inner { width: 100%; height: 100%; border-radius: 50%; overflow: hidden; border: 10px solid rgba(255,255,255,.14); background: #8E2A3F; }
+.hero-circle { position: relative; justify-self: center; width: min(100%, 600px); aspect-ratio: 1; border-radius: 50%; padding: 22px; }
+/* Subtle motion: the dashed gold ring turns slowly and the photo frame glows softly */
+.hero-circle::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px dashed rgba(201,164,76,.7); animation: ring-spin 50s linear infinite; pointer-events: none; }
+.hero-circle-inner { position: relative; width: 100%; height: 100%; border-radius: 50%; overflow: hidden; border: 10px solid rgba(255,255,255,.14); background: #8E2A3F; animation: ring-glow 6s ease-in-out infinite; }
+@keyframes ring-spin { to { transform: rotate(360deg); } }
+@keyframes ring-glow {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(201,164,76,0); }
+  50% { box-shadow: 0 0 36px 4px rgba(201,164,76,.28); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-circle::before, .hero-circle-inner { animation: none; }
+}
 .hero-circle-inner img { width: 100%; height: 100%; object-fit: cover; object-position: 55% center; }
 @media (max-width: 900px) {
   .hero-full { min-height: 0; padding: 40px 0 48px; }
