@@ -1,0 +1,61 @@
+<?php
+/**
+ * Inline SVG icons used by services and cards.
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+function aakam_icons() {
+	$open = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">';
+	return array(
+		'people'    => $open . '<circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0"/><path d="M17 11l2 2 4-4"/></svg>',
+		'book'      => $open . '<path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg>',
+		'shield'    => $open . '<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+		'chart'     => $open . '<path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>',
+		'briefcase' => $open . '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>',
+		'building'  => $open . '<rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/><path d="M10 21v-3h4v3"/></svg>',
+		'target'    => $open . '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>',
+		'eye'       => $open . '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+	);
+}
+
+/** Icon names shown in the Service editor. */
+function aakam_icon_choices() {
+	return array(
+		'people'    => 'People',
+		'book'      => 'Book',
+		'shield'    => 'Shield',
+		'chart'     => 'Chart',
+		'briefcase' => 'Briefcase',
+		'building'  => 'Building',
+		'target'    => 'Target',
+		'eye'       => 'Eye',
+	);
+}
+
+/** Colour styles for the service icon box. */
+function aakam_color_choices() {
+	return array(
+		'wine'  => array( 'Wine', 'background:#7B1F2E;color:#E0C068' ),
+		'gold'  => array( 'Gold', 'background:#C9A44C;color:#2A1418' ),
+		'deep'  => array( 'Deep wine', 'background:#4A0F1E;color:#E0C068' ),
+		'blush' => array( 'Blush', 'background:#F3DDE1;color:#7B1F2E' ),
+		'ink'   => array( 'Dark', 'background:#2A1418;color:#E0C068' ),
+		'light' => array( 'Light gold', 'background:#E0C068;color:#4A0F1E' ),
+	);
+}
+
+function aakam_icon( $name ) {
+	$icons = aakam_icons();
+	return isset( $icons[ $name ] ) ? $icons[ $name ] : $icons['briefcase'];
+}
+
+function aakam_wa_icon() {
+	return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.4.5-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.2z"/></svg>';
+}
+
+function aakam_menu_icon() {
+	return '<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7B1F2E" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>';
+}
