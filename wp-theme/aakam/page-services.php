@@ -11,7 +11,7 @@ while ( have_posts() ) :
 	aakam_the_page_hero( '<a class="btn btn-gold" href="' . esc_url( aakam_page_url( 'contact' ) ) . '">' . esc_html__( 'Discuss your requirement', 'aakam' ) . '</a>' );
 	?>
 <section class="container section-sm">
-<div class="grid grid-2">
+<div class="grid grid-3 services-grid">
 	<?php foreach ( aakam_get_services() as $s ) { aakam_service_card( $s, true ); } ?>
 </div>
 </section>

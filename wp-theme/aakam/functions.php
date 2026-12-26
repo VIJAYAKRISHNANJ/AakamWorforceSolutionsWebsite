@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AAKAM_VERSION', '1.2.0' );
+define( 'AAKAM_VERSION', '1.2.1' );
 define( 'AAKAM_DIR', get_template_directory() );
 define( 'AAKAM_URI', get_template_directory_uri() );
 

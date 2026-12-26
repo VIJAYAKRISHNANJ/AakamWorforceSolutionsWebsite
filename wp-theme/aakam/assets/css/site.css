@@ -376,3 +376,6 @@ a.contact-item:hover { border-color: #F5C518; color: #FFFFFF; }
 .contact-value { display: block; font-size: 15px; font-weight: 700; word-break: break-word; }
 .contact-note { display: block; font-size: 13px; color: #E3C9CF; margin-top: 2px; }
 .contact-value { word-break: normal; overflow-wrap: anywhere; }
+/* Services page: 1 2 3 / 4 5 6 on desktop */
+@media (max-width: 1100px) { .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) { .services-grid { grid-template-columns: minmax(0, 1fr); } }
