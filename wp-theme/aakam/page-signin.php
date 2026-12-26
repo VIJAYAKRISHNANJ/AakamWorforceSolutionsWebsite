@@ -24,6 +24,7 @@ $email = aakam_opt( 'email' );
 <p class="text"><?php esc_html_e( 'Until the portal opens, send us your resume and we\'ll match you with suitable openings.', 'aakam' ); ?></p>
 <a class="btn btn-wine" href="mailto:<?php echo esc_attr( $email ); ?>?subject=Resume%20submission"><?php esc_html_e( 'Email your resume', 'aakam' ); ?></a>
 <a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Send it on WhatsApp', 'aakam' ); ?></a>
+<?php aakam_social_row( true ); ?>
 </div>
 <div data-for="emp" hidden style="display:flex;flex-direction:column;gap:16px">
 <h2 style="font-size:22px;font-weight:700;color:#FFFFFF"><?php esc_html_e( 'Hiring or need HR support?', 'aakam' ); ?></h2>

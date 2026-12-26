@@ -111,6 +111,47 @@ function aakam_service_card( $post, $full = false ) {
 	}
 }
 
+/** LinkedIn and Instagram as a row of round buttons. $labels shows the names next to the logos. */
+function aakam_social_row( $labels = false ) {
+	$links = array(
+		'linkedin'  => 'LinkedIn',
+		'instagram' => 'Instagram',
+	);
+	$out = '';
+	foreach ( $links as $key => $name ) {
+		$url = aakam_opt( $key );
+		if ( ! $url ) {
+			continue;
+		}
+		/* translators: %s: LinkedIn or Instagram */
+		$label = sprintf( __( 'Aakam on %s', 'aakam' ), $name );
+		$out  .= '<a class="social-btn sb-' . esc_attr( $key ) . '" href="' . esc_url( $url ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( $label ) . '">' . aakam_social_icon( $key ) . ( $labels ? '<span>' . esc_html( $name ) . '</span>' : '' ) . '</a>';
+	}
+	if ( $out ) {
+		echo '<div class="social-row' . ( $labels ? ' social-row-labels' : '' ) . '">' . $out . '</div>'; // phpcs:ignore -- built from escaped parts.
+	}
+}
+
+/** Footer: Instagram, LinkedIn and WhatsApp as small outline icons. */
+function aakam_footer_social() {
+	$links = array(
+		'instagram' => array( 'Instagram', aakam_opt( 'instagram' ) ),
+		'linkedin'  => array( 'LinkedIn', aakam_opt( 'linkedin' ) ),
+		'whatsapp'  => array( 'WhatsApp', aakam_wa() ),
+	);
+	$out = '';
+	foreach ( $links as $key => $link ) {
+		if ( ! $link[1] ) {
+			continue;
+		}
+		/* translators: %s: Instagram, LinkedIn or WhatsApp */
+		$out .= '<a class="footer-icon" href="' . esc_url( $link[1] ) . '" target="_blank" rel="noopener" aria-label="' . esc_attr( sprintf( __( 'Aakam on %s', 'aakam' ), $link[0] ) ) . '">' . aakam_outline_icon( $key ) . '</a>';
+	}
+	if ( $out ) {
+		echo '<div class="footer-icons">' . $out . '</div>'; // phpcs:ignore -- built from escaped parts.
+	}
+}
+
 /** Blog card used on the blog page, archives and the home page. */
 function aakam_post_card() {
 	$cats = get_the_category();
@@ -168,6 +209,7 @@ function aakam_faq_section() {
 				<a class="btn btn-gold" href="tel:<?php echo esc_attr( aakam_tel() ); ?>"><?php echo esc_html( sprintf( __( 'Call %s', 'aakam' ), aakam_opt( 'phone' ) ) ); ?></a>
 				<a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>
 				<a href="mailto:<?php echo esc_attr( aakam_opt( 'email' ) ); ?>" style="color:#FFFFFF;font-size:14px;text-align:center"><?php echo esc_html( aakam_opt( 'email' ) ); ?></a>
+				<?php aakam_social_row(); ?>
 			</aside>
 		</div>
 	</section>

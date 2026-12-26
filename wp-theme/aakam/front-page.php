@@ -40,7 +40,7 @@ get_header();
 <div class="tile tile-deep" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:180px">
 <span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#F5C518"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
 <a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#FFFFFF;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
-<a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener" style="align-self:flex-start"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px"><a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a><?php aakam_social_row(); ?></div>
 </div>
 </div>
 </section>

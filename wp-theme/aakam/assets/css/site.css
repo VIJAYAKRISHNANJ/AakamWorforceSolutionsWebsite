@@ -396,3 +396,21 @@ a.contact-item:hover { border-color: #F5C518; color: #FFFFFF; }
 /* Less space between the home buttons and the boxes below */
 .hero-full { padding-bottom: clamp(28px, 3.5vw, 48px); }
 @media (max-width: 900px) { .hero-full { padding-bottom: 28px; } }
+/* LinkedIn and Instagram buttons (next to WhatsApp and email) */
+.social-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.social-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 44px; height: 44px; border-radius: 999px; color: #FFFFFF; text-decoration: none; transition: transform .15s ease, filter .15s ease; }
+.social-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+.social-btn:hover { color: #FFFFFF; transform: translateY(-1px); filter: brightness(1.1); }
+.sb-linkedin, .ci-linkedin { background: #0A66C2; color: #FFFFFF; }
+.sb-instagram, .ci-instagram { background: linear-gradient(45deg, #F58529, #DD2A7B 55%, #8134AF); color: #FFFFFF; }
+.social-row-labels .social-btn { width: auto; height: 40px; padding: 0 16px 0 12px; font-size: 14px; font-weight: 700; }
+.social-row-labels .social-btn svg { width: 18px; height: 18px; }
+.site-footer .social-row-labels .social-btn { height: 34px; padding: 0 12px 0 10px; font-size: 13px; }
+.site-footer .social-row-labels .social-btn:hover { text-decoration: none; }
+.site-footer .social-row { margin-top: 4px; }
+#faq .social-row { justify-content: center; }
+/* Footer: small outline icons like Loopin */
+.footer-icons { display: flex; gap: 18px; align-items: center; margin-top: 6px; }
+.site-footer .footer-icon { display: inline-flex; color: #E3C9CF; }
+.site-footer .footer-icon svg { width: 22px; height: 22px; }
+.site-footer .footer-icon:hover { color: #F5C518; text-decoration: none; }

@@ -25,18 +25,7 @@ if ( has_nav_menu( 'footer' ) ) {
 <li><a href="tel:<?php echo esc_attr( aakam_tel() ); ?>"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a></li>
 <li><a href="mailto:<?php echo esc_attr( aakam_opt( 'email' ) ); ?>"><?php echo esc_html( aakam_opt( 'email' ) ); ?></a></li>
 <li><?php echo esc_html( aakam_opt( 'office' ) ); ?></li>
-<?php
-$social = array();
-if ( aakam_opt( 'linkedin' ) ) {
-	$social[] = '<a href="' . esc_url( aakam_opt( 'linkedin' ) ) . '" rel="noopener" target="_blank">LinkedIn</a>';
-}
-if ( aakam_opt( 'instagram' ) ) {
-	$social[] = '<a href="' . esc_url( aakam_opt( 'instagram' ) ) . '" rel="noopener" target="_blank">Instagram</a>';
-}
-if ( $social ) {
-	echo '<li>' . implode( ' · ', $social ) . '</li>'; // phpcs:ignore -- escaped above.
-}
-?>
+<li><?php aakam_footer_social(); ?></li>
 </ul></div>
 </div>
 <div class="container footer-bottom"><span>© <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php echo esc_html( get_bloginfo( 'name' ) ); ?>. <?php esc_html_e( 'All rights reserved.', 'aakam' ); ?></span>
