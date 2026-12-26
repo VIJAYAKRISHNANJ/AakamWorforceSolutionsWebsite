@@ -1,6 +1,6 @@
 /* Makes the block editor look like the live site. Loaded only in the editor. */
-body { background: #4A0F1E; font-family: 'Instrument Sans', system-ui, sans-serif; color: #E3C9CF; font-size: 16px; line-height: 1.7; }
-h1, h2, h3, h4 { font-family: 'Mulish', system-ui, sans-serif; letter-spacing: -.02em; }
+body { background: #4A0F1E; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #E3C9CF; font-size: 16px; line-height: 1.7; }
+h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; letter-spacing: -.02em; }
 h2, h4 { font-size: 34px; font-weight: 800; color: #FFFFFF; line-height: 1.15; }
 h4 { font-size: 17px; }
 h3 { font-size: 20px; font-weight: 700; color: #F5C518; }

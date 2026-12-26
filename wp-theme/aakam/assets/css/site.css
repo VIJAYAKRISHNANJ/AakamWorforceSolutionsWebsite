@@ -388,14 +388,3 @@ a.contact-item:hover { border-color: #F5C518; color: #FFFFFF; }
 .footer-grid { padding-left: var(--side); padding-right: var(--side); }
 .footer-bottom { padding-left: var(--side); padding-right: var(--side); }
 @media (max-width: 1440px) { .footer-bottom { padding-right: 96px; } }
-
-/* ===== Fonts like Loopin: Mulish headings, Instrument Sans text, Cormorant italic accent ===== */
-:root { --font-head: 'Mulish', system-ui, -apple-system, 'Segoe UI', sans-serif; --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif; --font-accent: 'Cormorant', Georgia, serif; }
-body, button, input, select, textarea { font-family: var(--font-body); }
-h1, h2, h3, h4, .h2, .stat-big, .hero-full h1, .page-hero h1, .service-card h2, .service-card h3, .blog-card h2, .cta-band h2, .faq-item summary { font-family: var(--font-head); }
-.hero-full h1, .page-hero h1, .h2, .cta-band h2 { font-weight: 600; }
-.service-card h2, .service-card h3, .blog-card h2 { font-weight: 600; }
-.stat-big { font-weight: 700; }
-.btn, .nav-links { font-weight: 600; }
-/* Yellow highlighted word in the home heading: gold italic like Loopin */
-.hero-full h1 .gold { font-family: var(--font-accent); font-style: italic; font-weight: 500; font-size: 1.08em; letter-spacing: 0; }
