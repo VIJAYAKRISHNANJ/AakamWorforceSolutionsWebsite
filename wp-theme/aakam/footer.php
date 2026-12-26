@@ -2,7 +2,7 @@
 <footer class="site-footer">
 <div class="container footer-grid">
 <div>
-<img src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-name.webp' ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" width="200" height="94" loading="lazy" style="background:#FFFFFF;border-radius:16px;padding:8px 12px;width:200px;height:auto">
+<img src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-name-light.webp' ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) ); ?>" width="200" height="94" loading="lazy" style="width:200px;height:auto">
 <p style="margin-top:14px;font-size:14px;line-height:1.6"><?php echo esc_html( aakam_opt( 'tagline' ) ); ?></p>
 </div>
 <div><h2><?php esc_html_e( 'Pages', 'aakam' ); ?></h2>

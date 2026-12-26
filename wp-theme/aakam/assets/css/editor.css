@@ -1,9 +1,19 @@
 /* Makes the block editor look like the live site. Loaded only in the editor. */
-body { background: #F7F1F2; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #4A2C32; font-size: 16px; line-height: 1.7; }
+body { background: #4A0F1E; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #E3C9CF; font-size: 16px; line-height: 1.7; }
 h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; letter-spacing: -.02em; }
-h2 { font-size: 34px; font-weight: 800; color: #4A0F1E; line-height: 1.15; }
-h3 { font-size: 20px; font-weight: 800; color: #7B1F2E; }
-.editor-post-title__input, .wp-block-post-title { font-size: 40px !important; font-weight: 800; color: #4A0F1E; }
+h2, h4 { font-size: 34px; font-weight: 800; color: #FFFFFF; line-height: 1.15; }
+h4 { font-size: 17px; }
+h3 { font-size: 20px; font-weight: 800; color: #F5C518; }
+a { color: #F5C518; }
+.editor-post-title__input, .wp-block-post-title { font-size: 40px !important; font-weight: 800; color: #FFFFFF; }
+.is-style-tile-white, .is-style-tile-wine, .is-style-tile-deep, .is-style-tile-gold { border-radius: 28px; padding: 32px; }
+.is-style-tile-white { background: #5A1626; border: 1px solid #75283A; }
+.is-style-tile-wine { background: #651A2C; border: 1px solid rgba(245,197,24,.5); }
+.is-style-tile-deep { background: #3A0B17; }
+.is-style-tile-gold { background: #F5C518; color: #1A0509; }
+.is-style-tile-gold h2, .is-style-tile-gold h3, .is-style-tile-gold p { color: #1A0509; }
+p.is-style-eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #F5C518; }
+.wp-block-button__link { background: #F5C518; color: #1A0509; border-radius: 999px; font-weight: 800; }
 .aakam-grid-2, .aakam-grid-3, .aakam-grid-5 { display: block; }
 .aakam-grid-2 > .block-editor-inner-blocks > .block-editor-block-list__layout,
 .aakam-grid-3 > .block-editor-inner-blocks > .block-editor-block-list__layout,

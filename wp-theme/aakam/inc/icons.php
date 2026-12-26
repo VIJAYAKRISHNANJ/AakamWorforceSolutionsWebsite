@@ -38,12 +38,12 @@ function aakam_icon_choices() {
 /** Colour styles for the service icon box. */
 function aakam_color_choices() {
 	return array(
-		'wine'  => array( 'Wine', 'background:#7B1F2E;color:#E0C068' ),
-		'gold'  => array( 'Gold', 'background:#C9A44C;color:#2A1418' ),
-		'deep'  => array( 'Deep wine', 'background:#4A0F1E;color:#E0C068' ),
-		'blush' => array( 'Blush', 'background:#F3DDE1;color:#7B1F2E' ),
-		'ink'   => array( 'Dark', 'background:#2A1418;color:#E0C068' ),
-		'light' => array( 'Light gold', 'background:#E0C068;color:#4A0F1E' ),
+		'wine'  => array( 'Wine', 'background:#651A2C;color:#F5C518' ),
+		'gold'  => array( 'Gold', 'background:#F5C518;color:#1A0509' ),
+		'deep'  => array( 'Deep wine', 'background:#3A0B17;color:#F5C518' ),
+		'blush' => array( 'Blush', 'background:#651A2C;color:#FFFFFF' ),
+		'ink'   => array( 'Dark', 'background:#2E0811;color:#F5C518' ),
+		'light' => array( 'Light gold', 'background:#FFD43B;color:#1A0509' ),
 	);
 }
 

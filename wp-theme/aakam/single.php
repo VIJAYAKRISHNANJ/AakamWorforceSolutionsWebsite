@@ -9,7 +9,7 @@ while ( have_posts() ) :
 	the_post();
 	$cats  = get_the_category();
 	$badge = $cats ? $cats[0]->name : __( 'Blog', 'aakam' );
-	$meta  = '<span class="blog-meta" style="color:#E8CDD2"><time datetime="' . esc_attr( get_the_date( 'c' ) ) . '">' . esc_html( get_the_date() ) . '</time> · ' . esc_html( aakam_reading_time() ) . '</span>';
+	$meta  = '<span class="blog-meta" style="color:#E3C9CF"><time datetime="' . esc_attr( get_the_date( 'c' ) ) . '">' . esc_html( get_the_date() ) . '</time> · ' . esc_html( aakam_reading_time() ) . '</span>';
 	aakam_page_hero( $badge, get_the_title(), has_excerpt() ? get_the_excerpt() : '', $meta );
 	?>
 <section class="container section-sm">

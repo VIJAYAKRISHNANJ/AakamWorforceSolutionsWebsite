@@ -16,7 +16,7 @@
 	<?php echo wp_get_attachment_image( get_theme_mod( 'custom_logo' ), 'medium', false, array( 'class' => 'brand-name-img', 'alt' => '' ) ); ?>
 <?php else : ?>
 	<img class="brand-symbol" src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-symbol.webp' ); ?>" alt="" width="56" height="56">
-	<img class="brand-name-img" src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-name.webp' ); ?>" alt="" width="128" height="60">
+	<img class="brand-name-img" src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-name-light.webp' ); ?>" alt="" width="128" height="60">
 <?php endif; ?>
 </a>
 <button class="menu-toggle" type="button" aria-label="<?php esc_attr_e( 'Open menu', 'aakam' ); ?>" aria-expanded="false" aria-controls="nav-links"><?php echo aakam_menu_icon(); // phpcs:ignore -- static SVG. ?></button>

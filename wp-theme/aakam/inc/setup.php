@@ -19,14 +19,12 @@ add_action( 'after_setup_theme', function () {
 	add_editor_style( array( 'assets/css/site.css', 'assets/css/wp.css', 'assets/css/editor.css' ) );
 
 	add_theme_support( 'editor-color-palette', array(
-		array( 'name' => 'Wine', 'slug' => 'wine', 'color' => '#7B1F2E' ),
-		array( 'name' => 'Deep wine', 'slug' => 'wine-deep', 'color' => '#4A0F1E' ),
-		array( 'name' => 'Gold', 'slug' => 'gold', 'color' => '#C9A44C' ),
-		array( 'name' => 'Light gold', 'slug' => 'gold-light', 'color' => '#E0C068' ),
-		array( 'name' => 'Blush', 'slug' => 'blush', 'color' => '#F3DDE1' ),
-		array( 'name' => 'Background', 'slug' => 'bg', 'color' => '#F7F1F2' ),
-		array( 'name' => 'Ink', 'slug' => 'ink', 'color' => '#2A1418' ),
+		array( 'name' => 'Brown', 'slug' => 'brown', 'color' => '#4A0F1E' ),
+		array( 'name' => 'Card brown', 'slug' => 'card', 'color' => '#5A1626' ),
+		array( 'name' => 'Dark brown', 'slug' => 'brown-dark', 'color' => '#2E0811' ),
+		array( 'name' => 'Yellow', 'slug' => 'yellow', 'color' => '#F5C518' ),
 		array( 'name' => 'White', 'slug' => 'white', 'color' => '#FFFFFF' ),
+		array( 'name' => 'Soft text', 'slug' => 'soft', 'color' => '#E3C9CF' ),
 	) );
 
 	add_image_size( 'aakam-card', 800, 500, true );
@@ -82,7 +80,7 @@ add_action( 'wp_head', function () {
 		echo '<link rel="icon" type="image/png" sizes="32x32" href="' . esc_url( AAKAM_URI . '/assets/images/favicon-32.png' ) . '">' . "\n";
 		echo '<link rel="apple-touch-icon" href="' . esc_url( AAKAM_URI . '/assets/images/apple-touch-icon.png' ) . '">' . "\n";
 	}
-	echo '<meta name="theme-color" content="#7B1F2E">' . "\n";
+	echo '<meta name="theme-color" content="#4A0F1E">' . "\n";
 }, 5 );
 
 // Google Analytics (GA4) — ID set in Customizer.
@@ -112,15 +110,15 @@ add_action( 'send_headers', function () {
 // Block styles the client can pick for Group blocks (cards in the brand colours).
 add_action( 'init', function () {
 	$styles = array(
-		'tile-white' => 'White card',
-		'tile-wine'  => 'Wine card',
-		'tile-deep'  => 'Deep wine card',
-		'tile-gold'  => 'Gold card',
+		'tile-white' => 'Brown card',
+		'tile-wine'  => 'Brown card with yellow edge',
+		'tile-deep'  => 'Dark brown card',
+		'tile-gold'  => 'Yellow card',
 	);
 	foreach ( $styles as $name => $label ) {
 		register_block_style( 'core/group', array( 'name' => $name, 'label' => $label ) );
 	}
-	register_block_style( 'core/paragraph', array( 'name' => 'eyebrow', 'label' => 'Small gold label' ) );
+	register_block_style( 'core/paragraph', array( 'name' => 'eyebrow', 'label' => 'Small yellow label' ) );
 	register_block_style( 'core/paragraph', array( 'name' => 'stat', 'label' => 'Big number' ) );
 	register_block_style( 'core/gallery', array( 'name' => 'bento', 'label' => 'Bento gallery' ) );
 } );
