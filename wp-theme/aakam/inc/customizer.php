@@ -28,7 +28,6 @@ function aakam_defaults() {
 		'hero_btn1_url' => '/services/',
 		'hero_btn2'    => 'Contact Us',
 		'hero_btn2_url' => '/contact/',
-		'hero_image'   => '',
 		'stat_value'   => '5+ yrs',
 		'stat_label'   => 'Consultant experience',
 		'serve_list'   => 'Startups, SMEs, Corporates, Schools, Colleges',
@@ -130,16 +129,4 @@ add_action( 'customize_register', function ( $wp ) {
 			'description' => $f[3],
 		) );
 	}
-
-	// Optional photo for the home hero circle (otherwise the logo is shown).
-	$wp->add_setting( 'aakam_hero_image', array(
-		'default'           => '',
-		'sanitize_callback' => 'absint',
-	) );
-	$wp->add_control( new WP_Customize_Media_Control( $wp, 'aakam_hero_image', array(
-		'label'       => __( 'Picture in the circle', 'aakam' ),
-		'description' => __( 'Optional. Leave empty to show the Aakam logo.', 'aakam' ),
-		'section'     => 'aakam_hero',
-		'mime_type'   => 'image',
-	) ) );
 } );

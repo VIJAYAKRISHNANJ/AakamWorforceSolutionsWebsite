@@ -13,7 +13,6 @@ if ( 'posts' === get_option( 'show_on_front' ) ) {
 
 get_header();
 
-$hero_img = (int) get_theme_mod( 'aakam_hero_image', 0 );
 ?>
 <section class="hero-full">
 <div class="hero-full-grid">
@@ -25,13 +24,6 @@ $hero_img = (int) get_theme_mod( 'aakam_hero_image', 0 );
 <?php if ( aakam_opt( 'hero_btn1' ) ) : ?><a class="btn btn-gold" href="<?php echo esc_url( aakam_link( aakam_opt( 'hero_btn1_url' ) ) ); ?>"><?php echo esc_html( aakam_opt( 'hero_btn1' ) ); ?></a><?php endif; ?>
 <?php if ( aakam_opt( 'hero_btn2' ) ) : ?><a class="btn btn-ghost" href="<?php echo esc_url( aakam_link( aakam_opt( 'hero_btn2_url' ) ) ); ?>"><?php echo esc_html( aakam_opt( 'hero_btn2' ) ); ?></a><?php endif; ?>
 </div>
-</div>
-<div class="hero-circle">
-<?php if ( $hero_img ) : ?>
-	<div class="hero-circle-inner"><?php echo wp_get_attachment_image( $hero_img, 'large', false, array( 'fetchpriority' => 'high', 'loading' => 'eager' ) ); ?></div>
-<?php else : ?>
-	<div class="hero-circle-inner hero-circle-logo"><img src="<?php echo esc_url( AAKAM_URI . '/assets/images/logo-mark-hero.webp' ); ?>" alt="<?php echo esc_attr( get_bloginfo( 'name' ) . ' logo' ); ?>" width="480" height="447" fetchpriority="high"></div>
-<?php endif; ?>
 </div>
 </div>
 </section>
@@ -47,7 +39,7 @@ $hero_img = (int) get_theme_mod( 'aakam_hero_image', 0 );
 </div>
 <div class="tile tile-deep" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:180px">
 <span style="font-size:14px;font-weight:700;color:#F5C518"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
-<a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#FFFFFF;font-size:24px;font-weight:800;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
+<a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#FFFFFF;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
 <a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener" style="align-self:flex-start"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>
 </div>
 </div>

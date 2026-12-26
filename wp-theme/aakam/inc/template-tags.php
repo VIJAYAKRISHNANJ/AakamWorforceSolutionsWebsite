@@ -163,7 +163,7 @@ function aakam_faq_section() {
 				<?php endforeach; ?>
 			</div>
 			<aside class="tile tile-deep" style="flex:1 1 300px;display:flex;flex-direction:column;gap:14px">
-				<h3 style="font-size:24px;font-weight:800"><?php esc_html_e( 'Still have questions?', 'aakam' ); ?></h3>
+				<h3 style="font-size:20px;font-weight:700"><?php esc_html_e( 'Still have questions?', 'aakam' ); ?></h3>
 				<p style="font-size:15px;line-height:1.6;color:#E3C9CF"><?php esc_html_e( 'We\'re here to help. Reach out to our team directly.', 'aakam' ); ?></p>
 				<a class="btn btn-gold" href="tel:<?php echo esc_attr( aakam_tel() ); ?>"><?php echo esc_html( sprintf( __( 'Call %s', 'aakam' ), aakam_opt( 'phone' ) ) ); ?></a>
 				<a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>

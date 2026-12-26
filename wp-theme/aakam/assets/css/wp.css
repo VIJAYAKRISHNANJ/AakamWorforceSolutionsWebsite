@@ -148,3 +148,16 @@ p.is-style-eyebrow, .is-style-tile-wine p.is-style-eyebrow, .is-style-tile-deep 
 .nav-links .page-numbers.current { background: #F5C518; color: #1A0509; }
 .navigation.pagination .nav-links a.page-numbers { color: #FFFFFF; }
 .navigation.pagination .nav-links a.page-numbers:hover { color: #1A0509; background: #F5C518; }
+
+/* ===== Text sizes like Loopin ===== */
+.entry-content h2 { font-size: clamp(24px, 2.6vw, 36px); font-weight: 700; line-height: 1.22; }
+.entry-content h3 { font-size: 20px; font-weight: 700; }
+.entry-content h4 { font-size: 17px; font-weight: 700; }
+p.is-style-stat { font-size: clamp(32px, 3vw, 44px); }
+.is-style-tile-white, .is-style-tile-wine, .is-style-tile-deep, .is-style-tile-gold { padding: 28px; }
+.post-article { padding: 36px; }
+.post-article h2 { font-size: 22px; }
+.post-cover { margin: -36px -36px 24px !important; }
+@media (max-width: 720px) { .post-article { padding: 22px; } .post-cover { margin: -22px -22px 18px !important; } }
+.blog-thumb { margin: -28px -28px 4px; }
+@media (max-width: 720px) { .blog-thumb { margin: -22px -22px 4px; } }

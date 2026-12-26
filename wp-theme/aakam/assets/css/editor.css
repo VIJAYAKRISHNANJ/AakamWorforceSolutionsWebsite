@@ -3,7 +3,7 @@ body { background: #4A0F1E; font-family: 'Plus Jakarta Sans', system-ui, sans-se
 h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; letter-spacing: -.02em; }
 h2, h4 { font-size: 34px; font-weight: 800; color: #FFFFFF; line-height: 1.15; }
 h4 { font-size: 17px; }
-h3 { font-size: 20px; font-weight: 800; color: #F5C518; }
+h3 { font-size: 20px; font-weight: 700; color: #F5C518; }
 a { color: #F5C518; }
 .editor-post-title__input, .wp-block-post-title { font-size: 40px !important; font-weight: 800; color: #FFFFFF; }
 .is-style-tile-white, .is-style-tile-wine, .is-style-tile-deep, .is-style-tile-gold { border-radius: 28px; padding: 32px; }
