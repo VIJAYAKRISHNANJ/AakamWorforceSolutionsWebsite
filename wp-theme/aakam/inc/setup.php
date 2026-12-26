@@ -45,7 +45,7 @@ function aakam_asset_ver( $file ) {
 }
 
 add_action( 'wp_enqueue_scripts', function () {
-	wp_enqueue_style( 'aakam-fonts', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
+	wp_enqueue_style( 'aakam-fonts', 'https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@600;700;800&family=Cormorant:ital,wght@1,500;1,600&display=swap', array(), null );
 	wp_enqueue_style( 'aakam-site', AAKAM_URI . '/assets/css/site.css', array(), aakam_asset_ver( 'assets/css/site.css' ) );
 	wp_enqueue_style( 'aakam-wp', AAKAM_URI . '/assets/css/wp.css', array( 'aakam-site' ), aakam_asset_ver( 'assets/css/wp.css' ) );
 	wp_enqueue_script( 'aakam-site', AAKAM_URI . '/assets/js/site.js', array(), aakam_asset_ver( 'assets/js/site.js' ), array( 'strategy' => 'defer', 'in_footer' => true ) );
@@ -62,7 +62,7 @@ add_action( 'wp_enqueue_scripts', function () {
 } );
 
 add_action( 'enqueue_block_editor_assets', function () {
-	wp_enqueue_style( 'aakam-editor-fonts', 'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap', array(), null );
+	wp_enqueue_style( 'aakam-editor-fonts', 'https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Mulish:wght@600;700;800&family=Cormorant:ital,wght@1,500;1,600&display=swap', array(), null );
 } );
 
 // Preconnect for Google Fonts.
