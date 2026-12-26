@@ -55,11 +55,17 @@ function aakam_handle_contact() {
 		update_post_meta( $id, '_aakam_interest', $interest );
 	}
 
-	$to      = aakam_opt( 'email' ) ? aakam_opt( 'email' ) : get_option( 'admin_email' );
+	$to = array( aakam_opt( 'email' ) ? aakam_opt( 'email' ) : get_option( 'admin_email' ) );
+	if ( is_email( aakam_opt( 'email_cc' ) ) ) {
+		$to[] = aakam_opt( 'email_cc' );
+	}
 	$subject = sprintf( 'New enquiry from %s — %s', $name, get_bloginfo( 'name' ) );
 	$body    = "Name: {$name}\nEmail: {$email}\nPhone: " . ( $phone ? $phone : 'Not provided' ) . "\nInterested in: {$interest}\n\nMessage:\n{$message}\n\n— Sent from the website contact form. All enquiries are also saved under Dashboard → Enquiries.";
 	$headers = array( 'Reply-To: ' . $name . ' <' . $email . '>' );
-	wp_mail( $to, $subject, $body, $headers );
+	$sent = wp_mail( $to, $subject, $body, $headers );
+	if ( $id && ! is_wp_error( $id ) ) {
+		update_post_meta( $id, '_aakam_mail_sent', $sent ? 'yes' : 'no' );
+	}
 
 	// The enquiry is saved even if the email fails, so the visitor still sees success.
 	wp_send_json_success( array( 'message' => sprintf( __( 'Thank you, %s. We have received your message and will contact you shortly.', 'aakam' ), $name ) ) );
@@ -73,5 +79,23 @@ add_action( 'add_meta_boxes_aakam_enquiry', function () {
 		echo '<p><strong>Email:</strong> <a href="mailto:' . esc_attr( $email ) . '">' . esc_html( $email ) . '</a></p>';
 		echo '<p><strong>Phone:</strong> ' . ( $phone ? '<a href="tel:' . esc_attr( preg_replace( '/[^0-9+]/', '', $phone ) ) . '">' . esc_html( $phone ) . '</a>' : '—' ) . '</p>';
 		echo '<p><strong>Interested in:</strong> ' . esc_html( get_post_meta( $post->ID, '_aakam_interest', true ) ) . '</p>';
+		$mailed = get_post_meta( $post->ID, '_aakam_mail_sent', true );
+		if ( $mailed ) {
+			echo '<p><strong>Email notification:</strong> ' . ( 'yes' === $mailed ? esc_html__( 'sent', 'aakam' ) : esc_html__( 'failed to send', 'aakam' ) ) . '</p>';
+		}
 	}, 'aakam_enquiry', 'side', 'high' );
+} );
+
+// Send website emails from the real business address instead of wordpress@domain.
+add_filter( 'wp_mail_from', function ( $from ) {
+	$email = aakam_opt( 'email' );
+	$host  = wp_parse_url( home_url(), PHP_URL_HOST );
+	$host  = preg_replace( '/^www\./', '', (string) $host );
+	if ( is_email( $email ) && $host && substr( strtolower( $email ), -strlen( '@' . $host ) ) === '@' . strtolower( $host ) ) {
+		return $email;
+	}
+	return $from;
+} );
+add_filter( 'wp_mail_from_name', function ( $name ) {
+	return 'WordPress' === $name ? get_bloginfo( 'name' ) : $name;
 } );

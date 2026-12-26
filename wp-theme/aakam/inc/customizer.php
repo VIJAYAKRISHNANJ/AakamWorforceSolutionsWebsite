@@ -84,6 +84,7 @@ add_action( 'customize_register', function ( $wp ) {
 		'phone'       => array( 'aakam_contact', 'Phone number', 'text', 'Shown on the site, e.g. +91 96294 02221' ),
 		'whatsapp'    => array( 'aakam_contact', 'WhatsApp number', 'text', 'Country code and number, digits only, e.g. 919629402221' ),
 		'email'       => array( 'aakam_contact', 'Email', 'email', 'Shown on the site. Contact form messages are also sent here.' ),
+		'email_cc'    => array( 'aakam_contact', 'Also send enquiries to', 'email', 'Optional. A second inbox (for example a Gmail address) that also gets every contact form message. Not shown on the site.' ),
 		'office'      => array( 'aakam_contact', 'Office location', 'text', '' ),
 		'office_note' => array( 'aakam_contact', 'Office note', 'text', '' ),
 		'linkedin'    => array( 'aakam_contact', 'LinkedIn link', 'url', '' ),
