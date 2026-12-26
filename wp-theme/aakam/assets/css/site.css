@@ -379,3 +379,12 @@ a.contact-item:hover { border-color: #F5C518; color: #FFFFFF; }
 /* Services page: 1 2 3 / 4 5 6 on desktop */
 @media (max-width: 1100px) { .services-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .services-grid { grid-template-columns: minmax(0, 1fr); } }
+
+/* ===== Centred content with space on the left and right (like Loopin: 1280px wide) ===== */
+:root { --side: clamp(20px, 4vw, 32px); --content: 1280px; }
+.container { max-width: calc(var(--content) + 2 * var(--side)); padding-left: var(--side); padding-right: var(--side); }
+.hero-full-grid { max-width: calc(var(--content) + 2 * var(--side)); margin: 0 auto; padding-left: var(--side); padding-right: var(--side); }
+.page-band .page-hero { max-width: calc(var(--content) + 2 * var(--side)); margin: 0 auto; padding-left: var(--side); padding-right: var(--side); }
+.footer-grid { padding-left: var(--side); padding-right: var(--side); }
+.footer-bottom { padding-left: var(--side); padding-right: var(--side); }
+@media (max-width: 1440px) { .footer-bottom { padding-right: 96px; } }
