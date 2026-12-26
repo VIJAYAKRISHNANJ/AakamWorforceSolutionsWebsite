@@ -31,14 +31,14 @@ get_header();
 <section class="container section-sm" style="padding-top:24px">
 <div class="grid grid-3">
 <div class="tile tile-gold" style="display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-height:180px">
-<span style="font-size:14px;font-weight:700"><?php echo esc_html( aakam_opt( 'stat_label' ) ); ?></span><span class="stat-big"><?php echo esc_html( aakam_opt( 'stat_value' ) ); ?></span>
+<span style="font-size:15px;font-weight:800;letter-spacing:.01em"><?php echo esc_html( aakam_opt( 'stat_label' ) ); ?></span><span class="stat-big"><?php echo esc_html( aakam_opt( 'stat_value' ) ); ?></span>
 </div>
 <div class="tile tile-white" style="display:flex;flex-direction:column;gap:14px;min-height:180px">
-<span style="font-size:14px;font-weight:700;color:#E3C9CF"><?php esc_html_e( 'Who we serve', 'aakam' ); ?></span>
+<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#E3C9CF"><?php esc_html_e( 'Who we serve', 'aakam' ); ?></span>
 <div class="chips"><?php foreach ( array_filter( array_map( 'trim', explode( ',', aakam_opt( 'serve_list' ) ) ) ) as $who ) : ?><span class="chip"><?php echo esc_html( $who ); ?></span><?php endforeach; ?></div>
 </div>
 <div class="tile tile-deep" style="display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:180px">
-<span style="font-size:14px;font-weight:700;color:#F5C518"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
+<span style="font-size:15px;font-weight:800;letter-spacing:.01em;color:#F5C518"><?php esc_html_e( 'Talk to a consultant', 'aakam' ); ?></span>
 <a href="tel:<?php echo esc_attr( aakam_tel() ); ?>" style="color:#FFFFFF;font-size:20px;font-weight:700;text-decoration:none"><?php echo esc_html( aakam_opt( 'phone' ) ); ?></a>
 <a class="btn btn-whatsapp" href="<?php echo esc_url( aakam_wa() ); ?>" target="_blank" rel="noopener" style="align-self:flex-start"><?php esc_html_e( 'Chat on WhatsApp', 'aakam' ); ?></a>
 </div>
