@@ -18,7 +18,7 @@ get_header();
 <div class="hero-full-grid">
 <div>
 <?php if ( aakam_opt( 'hero_badge' ) ) : ?><span class="hero-badge"><?php echo esc_html( aakam_opt( 'hero_badge' ) ); ?></span><?php endif; ?>
-<h1><?php echo esc_html( aakam_opt( 'hero_before' ) ); ?> <span class="gold"><?php echo esc_html( aakam_opt( 'hero_gold' ) ); ?></span><?php echo esc_html( aakam_opt( 'hero_after' ) ); ?></h1>
+<h1><?php echo esc_html( aakam_opt( 'hero_before' ) ); ?> <span class="gold"><?php echo esc_html( aakam_opt( 'hero_gold' ) ); ?></span><br><?php echo esc_html( trim( aakam_opt( 'hero_after' ) ) ); ?></h1>
 <?php if ( aakam_opt( 'hero_lead' ) ) : ?><p class="lead"><?php echo esc_html( aakam_opt( 'hero_lead' ) ); ?></p><?php endif; ?>
 <div class="btn-row">
 <?php if ( aakam_opt( 'hero_btn1' ) ) : ?><a class="btn btn-gold" href="<?php echo esc_url( aakam_link( aakam_opt( 'hero_btn1_url' ) ) ); ?>"><?php echo esc_html( aakam_opt( 'hero_btn1' ) ); ?></a><?php endif; ?>

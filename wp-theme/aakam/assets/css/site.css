@@ -388,3 +388,11 @@ a.contact-item:hover { border-color: #F5C518; color: #FFFFFF; }
 .footer-grid { padding-left: var(--side); padding-right: var(--side); }
 .footer-bottom { padding-left: var(--side); padding-right: var(--side); }
 @media (max-width: 1440px) { .footer-bottom { padding-right: 96px; } }
+/* Home heading on two lines: "Empowering Growth" / "Through People" */
+.hero-full h1 .gold { display: inline; }
+/* Phone menu button: yellow lines */
+.menu-toggle { color: #F5C518; border: 1px solid rgba(245,197,24,.45); }
+.menu-toggle:hover, .menu-toggle[aria-expanded="true"] { background: #F5C518; color: #1A0509; }
+/* Less space between the home buttons and the boxes below */
+.hero-full { padding-bottom: clamp(28px, 3.5vw, 48px); }
+@media (max-width: 900px) { .hero-full { padding-bottom: 28px; } }
